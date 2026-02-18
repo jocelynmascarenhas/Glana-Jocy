@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For Glana ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        :root { --grad: linear-gradient(135deg, #ff4b2b, #ff416c); }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        body { 
+            background: #ff416c; 
+            color: white; 
+            overflow: hidden; 
+            position: fixed; 
+            width: 100%;
+        }
+        
+        .container {
+            height: 100vh;
+            overflow-y: scroll;
+            scroll-snap-type: y mandatory;
+            scroll-behavior: smooth;
+            background: var(--grad);
+        }
+
+        section {
+            height: 100vh;
+            width: 100vw;
+            scroll-snap-align: start;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 30px;
+            background: var(--grad);
+        }
+
+        .photo-circle {
+            width: 200px; height: 200px;
+            border-radius: 50%;
+            border: 6px solid white;
+            overflow: hidden;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            background: rgba(255,255,255,0.2);
+        }
+        .photo-circle img { width: 100%; height: 100%; object-fit: cover; }
+
+        .big-icon {
+            margin-bottom: 30px;
+            color: white;
+            filter: drop-shadow(0 5px 10px rgba(0,0,0,0.1));
+        }
+
+        h1 { font-size: 2rem; font-weight: 800; line-height: 1.2; margin-bottom: 10px; }
+        h2 { font-size: 2.2rem; font-weight: 700; margin-bottom: 15px; }
+        .subtext { font-size: 1.1rem; line-height: 1.6; opacity: 0.95; max-width: 340px; }
+
+        .btn {
+            padding: 18px 40px;
+            background: white;
+            color: #ff416c;
+            border: none;
+            border-radius: 50px;
+            font-weight: 800;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            text-transform: uppercase;
+        }
+
+        .modal {
+            display: none; position: fixed; top: 0; left: 0;
+            width: 100%; height: 100%; background: rgba(0,0,0,0.9);
+            z-index: 1000; justify-content: center; align-items: center;
+        }
+        .modal-content {
+            background: white; padding: 40px 20px; border-radius: 30px;
+            text-align: center; width: 88%; max-width: 360px; position: relative; min-height: 380px;
+        }
+        .btn-group { margin-top: 50px; display: flex; justify-content: center; gap: 20px; position: relative; height: 60px; }
+        #yesBtn { background: #25D366; color: white; border: none; padding: 12px 35px; border-radius: 15px; font-weight: bold; font-size: 1.2rem; }
+        #noBtn { background: #eee; color: #444; border: none; padding: 12px 35px; border-radius: 15px; font-weight: bold; transition: 0.1s; z-index: 10; }
+        #modalTitle { color: #ff416c; font-size: 1.6rem; font-weight: 800; }
+    </style>
+</head>
+<body>
+
+<div class="container" id="main-container">
+    <section>
+        <div class="photo-circle">
+            <img src="https://i.ibb.co/vxZnvV0v/IMG-20260218-WA0000.jpg" alt="Glana & Jocy">
+        </div>
+        <h1>Reasons why Glana should move in with Jocy</h1>
+        <button class="btn" onclick="document.getElementById('s2').scrollIntoView()">Ready to explore?</button>
+    </section>
+
+    <section id="s2">
+        <i data-lucide="timer" size="100" class="big-icon"></i>
+        <h2>3,089 Days</h2>
+        <p class="subtext">8 years, 12,000 kilometers, and millions of minutes waiting. It’s time to close the gap for good and finally be in the same room.</p>
+    </section>
+
+    <section>
+        <i data-lucide="sparkles" size="100" class="big-icon"></i>
+        <h1 style="font-family: 'Dancing Script', cursive; font-size: 3.5rem;">What Jocy brings to the table?</h1>
+    </section>
+
+    <section>
+        <i data-lucide="heart" size="100" class="big-icon"></i>
+        <h2>Infinite Cuddles</h2>
+        <p class="subtext">Zero latency, 100% warmth. After 3,089 days of hugging a cold phone screen, you're being upgraded to the physical version with 24/7 availability.</p>
+    </section>
+
+    <section>
+        <i data-lucide="car" size="100" class="big-icon"></i>
+        <h2>Personal Chauffeur</h2>
+        <p class="subtext">Your private transit service. Since I know you’d rather do anything else than drive, you pick the music; I’ll handle the roads and the parking.</p>
+    </section>
+
+    <section>
+        <i data-lucide="moon" size="100" class="big-icon"></i>
+        <h2>Good Night Protocol</h2>
+        <p class="subtext">Retiring the '🌙' emoji. The last thing you see every night won't be a glowing blue screen, but a real forehead kiss that doesn't require WiFi.</p>
+    </section>
+
+    <section>
+        <i data-lucide="utensils-crossed" size="100" class="big-icon"></i>
+        <h2>All-time Chef</h2>
+        <p class="subtext">Includes custom breakfast requests, late-night pastas, and 5-star Chicken Curry & Keema—all served with a 100% 'I'll do the dishes' guarantee.</p>
+    </section>
+
+    <section>
+        <i data-lucide="shield-check" size="100" class="big-icon"></i>
+        <h2>Protector from Spiders</h2>
+        <p class="subtext">Advanced threat detection and relocation. If it has eight legs and it's in the room, it's my problem. You stay cozy; I’ll be the brave one.</p>
+    </section>
+
+    <section>
+        <i data-lucide="globe-2" size="100" class="big-icon"></i>
+        <h2>Travel Partner</h2>
+        <p class="subtext">No more separate flights. From now on, it's one suitcase (or three for you!), two passports, and a lifetime of exploring the world side-by-side.</p>
+    </section>
+
+    <section>
+        <i data-lucide="home" size="100" class="big-icon"></i>
+        <h2>A place to call our home</h2>
+        <p class="subtext">The end of 'your place' vs 'my place.' Finally, we put our stuff in the same drawer and realize that 'home' is wherever we are together.</p>
+    </section>
+
+    <section>
+        <i data-lucide="sunrise" size="100" class="big-icon"></i>
+        <h2>No more goodbyes.</h2>
+        <p class="subtext">No more goodbyes at the airport. Just one home base for us to explore the world from. It's time to start our local chapter.</p>
+        <button class="btn" onclick="showModal()">So, what do you think?</button>
+    </section>
+</div>
+
+<div id="proposalModal" class="modal">
+    <div class="modal-content" id="modalContent">
+        <h3 id="modalTitle">Are you ready to finally move in with me, Glana?</h3>
+        <div class="btn-group" id="btnGroup">
+            <button id="yesBtn">YES! 🏠</button>
+            <button id="noBtn">No</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    lucide.createIcons();
+
+    const modal = document.getElementById("proposalModal");
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const modalContent = document.getElementById("modalContent");
+
+    function showModal() { modal.style.display = "flex"; }
+
+    function moveButton() {
+        noBtn.style.position = "absolute";
+        const maxX = modalContent.clientWidth - noBtn.clientWidth - 20;
+        const maxY = modalContent.clientHeight - noBtn.clientHeight - 20;
+        noBtn.style.left = Math.random() * maxX + "px";
+        noBtn.style.top = Math.random() * maxY + "px";
+    }
+
+    noBtn.addEventListener("touchstart", (e) => { e.preventDefault(); moveButton(); });
+    noBtn.addEventListener("mouseover", moveButton);
+
+    yesBtn.onclick = () => {
+        confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+        document.getElementById("modalTitle").innerHTML = "Good choice, partner! ❤️";
+        document.getElementById("btnGroup").style.display = "none";
+    };
+</script>
+</body>
+</html>
